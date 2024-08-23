@@ -27,10 +27,8 @@
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/salahad77328658" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="salahad77328658" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/salahaddin-mohammed" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="salahaddin-mohammed" height="30" width="40" /></a>
 <a href="https://stackoverflow.com/users/13962699" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="13962699" height="30" width="40" /></a>
-<a href="https://dribbble.com/salahaddin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/dribbble.svg" alt="salahaddin" height="30" width="40" /></a>
 <a href="https://discord.gg/PzBqSu3yRD" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="PzBqSu3yRD" height="30" width="40" /></a>
 </p>
 
