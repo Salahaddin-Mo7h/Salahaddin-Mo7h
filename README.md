@@ -10,12 +10,9 @@ I care about clean architecture, secure mobile systems, and release pipelines th
 
 ### 🔧 Core Stack
 
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat&logo=swift&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Expo](https://img.shields.io/badge/Expo-000020?style=flat&logo=expo&logoColor=white)
 
 ### 🏗️ Architecture & Release
 
@@ -37,12 +34,13 @@ I care about clean architecture, secure mobile systems, and release pipelines th
 
 | App | Platform | Domain |
 |-----|----------|--------|
-| **Floward** | React Native | B2C · GCC |
-| **SCB Mobile** | React Native | Digital Banking |
-| **GOSI** | React Native | Government · KSA |
-| **Mashkor** | React Native | On-Demand Delivery |
+*Invest Bank UAE** | Android - iOS | Digital Banking |
+| **Floward** | Android - iOS| B2C · GCC |
+| **SCB Mobile** | Android - iOS | Digital Banking |
+| **GOSI** | Android - iOS | Government · KSA |
+| **Mashkor** | Android - iOS | On-Demand Delivery |
 
-*4 apps · millions of active users · MENA region*
+*5 apps · millions of active users · MENA region*
 
 ---
 
