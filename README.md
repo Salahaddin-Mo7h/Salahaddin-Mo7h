@@ -2,7 +2,7 @@
 
 ## Hey, I'm Salahaddin 👋
 
-Lead Mobile Engineer and Architect with 7+ years shipping production apps across fintech, digital banking, and consumer platforms — building for iOS and Android with React Native, Flutter, Swift, and Kotlin.
+Lead Mobile Engineer and Architect with 9+ years shipping production apps across fintech, digital banking, and consumer platforms — building for iOS and Android with React Native, Flutter, Swift, and Kotlin.
 
 I care about clean architecture, secure mobile systems, and release pipelines that let teams ship with confidence. Currently leading mobile at **Floward** and completing an **MSc in Computer Science** at the University of London.
 
